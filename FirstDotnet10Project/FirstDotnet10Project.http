@@ -1,0 +1,39 @@
+@rootURL = https://localhost:7246
+
+GET {{rootURL}}/weatherforecast/
+Accept: application/json
+
+###
+GET {{rootURL}}/api/school/GetAllStudents
+
+###
+POST {{rootURL}}/api/school/AddStudent
+Content-Type: application/json
+{
+  "StudentName" : "Rohit",
+  "Class" : "BTech 2023",
+  "Age" : 25,
+  "City" : "Jaipuz",
+  "Email" : "rohan@gmail.com",
+  "FatherName" : "Xyz",
+  "MotherName" : "Pqr",
+  "DOB" : "2000-10-10T00:00:00"
+}
+
+###
+PUT {{rootURL}}/api/school/UpdateStudent
+Content-Type: application/json
+{
+  "Id" : 2,
+  "StudentName" : "xyz",
+  "Class" : "xyz",
+  "Age" : 30,
+  "City" : "xyz",
+  "Email" : "rohan@gmail.com",
+  "FatherName" : "Xyz",
+  "MotherName" : "Pqr",
+  "DOB" : "2000-10-10T00:00:00"
+}
+
+###
+DELETE {{rootURL}}/api/school/DeleteStudent/2
